@@ -2,6 +2,13 @@ name: Monitor URL Changes
 
 on:
   workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - '.github/workflows/monitor.yml'
+      - 'url_state.json'
+  schedule:
+    - cron: '0 23,0-13 * * *'  # 每天 23:00、0-13点每小时运行
 
 permissions:
   contents: write
