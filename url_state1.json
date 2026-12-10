@@ -39,8 +39,13 @@
     ]
   },
   "https://ggzy.zj.gov.cn/jyxxgk/list.html?catenum=002001004": {
-    "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "records": []
+    "hash": "0bca5c18c0944e7fcf65bb162875e3e9af9342b0112d1d04570ea526aa5930c3",
+    "records": [
+      {
+        "title": "杭州市城市轨道交通18号线一期工程道路恢复1标段(萧山段)中标候选人公示[A3300000090009031001001]",
+        "url": "https://ggzy.zj.gov.cn/jyxxgk/002001/002001004/20261210/bb04cf42-5270-4613-86f5-a3e3c4e8ef31.html"
+      }
+    ]
   },
   "https://ggzy.zj.gov.cn/jyxxgk/list.html?catenum=002001005": {
     "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
